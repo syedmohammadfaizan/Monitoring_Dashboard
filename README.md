@@ -58,3 +58,11 @@ sudo /opt/aws/amazon-cloudwatch-agent/bin/amazon-cloudwatch-agent-ctl \
 # Generate CPU load for testing
 sudo yum install -y stress
 stress --cpu 2 --timeout 120
+
+
+---
+
+## 📝 Linkedin
+
+```bash
+Linkedin Link: https://www.linkedin.com/posts/md-faizan-bb9998234_aws-cloudcomputing-cloudwatch-activity-7384969306238971906-WQ-8?utm_source=share&utm_medium=member_desktop&rcm=ACoAADqFwb0B3mY-3tfXzS8MUobP_65azcolSNo
