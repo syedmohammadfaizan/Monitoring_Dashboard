@@ -44,7 +44,7 @@ It is designed for production environments to ensure high availability and perfo
 
 ## 📝 Example Commands
 
-```bash
+**```bash
 # SSH into your EC2 instance
 ssh -i "key.pem" ec2-user@<EC2-Public-IP>
 
